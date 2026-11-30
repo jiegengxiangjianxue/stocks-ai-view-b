@@ -1,8 +1,8 @@
 {
- "ts": "2026-11-30T07:00:18+08:00",
+ "ts": "2026-11-30T17:44:36+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 339,
- "n_transmissions": 1,
+ "n_input": 365,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -79,23 +79,64 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
-   "source": "财联社热门",
-   "time": "2026-11-30T07:00:01+08:00",
-   "url": "https://www.cls.cn/detail/2547311",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
+   "title": "54.3%赞成！瑞士举行全民公投，允许向美国、日本出口战争物资",
+   "source": "凤凰网",
+   "time": "2026-11-30T17:17:23+08:00",
+   "url": "https://news.ifeng.com/c/8yTc89o1gzh",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
+   "direct_bull": [
     {
-     "sector": "银行",
+     "sector": "军工",
      "stocks": [
-      "300663"
+      "688629"
      ]
     }
    ],
-   "inverse_bear": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "000697",
+      "002928"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "603402"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": null,
+    "trade_date": null,
+    "event_date": "2026-11-30",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "旧金山联储：美国长期通胀预期趋稳 美联储或无需急于加息应对油价上涨",
+   "source": "财联社电报",
+   "time": "2026-11-30T17:44:25+08:00",
+   "url": "https://www.cls.cn/detail/2548397",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "002928"
+     ]
+    }
+   ],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
