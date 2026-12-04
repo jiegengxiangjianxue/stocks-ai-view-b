@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-04T09:56:25+08:00",
+ "ts": "2026-12-04T21:39:37+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 368,
+ "n_input": 362,
  "n_transmissions": 3,
  "n_rules": 16,
  "rules": [
@@ -81,7 +81,7 @@
   {
    "title": "中国疾控中心：流感病毒检测阳性率继续上升",
    "source": "澎湃新闻",
-   "time": "2026-12-04T09:56:19+08:00",
+   "time": "2026-12-04T21:39:31+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34619261",
    "transmission_id": "epidemic",
    "label": "疫情",
@@ -90,13 +90,13 @@
     {
      "sector": "医药",
      "stocks": [
-      "603716"
+      "603233"
      ]
     },
     {
      "sector": "医疗器械",
      "stocks": [
-      "300753"
+      "688656"
      ]
     }
    ],
@@ -105,20 +105,21 @@
     {
      "sector": "旅游",
      "stocks": [
-      "002627"
+      "603199"
      ]
     },
     {
      "sector": "航空",
      "stocks": [
+      "600004",
       "688122",
-      "002928"
+      "600233"
      ]
     },
     {
      "sector": "餐饮",
      "stocks": [
-      "600754"
+      "600258"
      ]
     }
    ],
@@ -132,25 +133,33 @@
    }
   },
   {
-   "title": "俄版“星链”宣布第三批卫星入轨，该企业前一天刚被英国制裁",
-   "source": "凤凰网",
-   "time": "2026-12-04T09:43:45+08:00",
-   "url": "https://news.ifeng.com/c/8yZadd3JMt3",
-   "transmission_id": "export_control",
-   "label": "出口管制/制裁",
+   "title": "【每日收评】创业板指放量跌超4%，全市场超5000股收绿，量子科技、白酒板块逆势活跃",
+   "source": "财联社热门",
+   "time": "2026-12-04T21:24:56+08:00",
+   "url": "https://www.cls.cn/detail/2553224",
+   "transmission_id": "market_broad_down",
+   "label": "大盘普跌",
    "direct_bear": [],
    "direct_bull": [],
    "inverse_bull": [
     {
-     "sector": "半导体设备",
+     "sector": "银行",
      "stocks": [
-      "688709",
-      "000066"
+      "601939",
+      "601998"
      ]
     }
    ],
    "inverse_bear": [],
-   "hedge": [],
+   "hedge": [
+    {
+     "sector": "银行",
+     "stocks": [
+      "601939",
+      "601998"
+     ]
+    }
+   ],
    "flow_evidence": {
     "status": "insufficient",
     "source": null,
@@ -158,25 +167,38 @@
     "event_date": "2026-12-04",
     "matched_codes": []
    },
-   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+   "note": "普跌时资金流向低估值防御; 逆势活跃的板块 (如 PCB/白酒) 是当日主线"
   },
   {
-   "title": "特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑”",
-   "source": "财联社热门",
-   "time": "2026-12-04T09:42:15+08:00",
-   "url": "https://www.cls.cn/detail/2552595",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [
+   "title": "财联社12月4日电，国内商品期货夜盘开盘涨跌不一，沪银跌近4.8%，液化气跌3.46%，沪锡跌3.33%，燃油跌超3%，原油跌2.87%，纯苯跌2.77%，沪金跌2.19%。",
+   "source": "财联社电报",
+   "time": "2026-12-04T21:25:18+08:00",
+   "url": "https://www.cls.cn/detail/2553540",
+   "transmission_id": "oil_down",
+   "label": "油价下跌",
+   "direct_bear": [
     {
-     "sector": "科技",
+     "sector": "油服工程",
      "stocks": [
-      "688435"
+      "600583"
      ]
     }
    ],
-   "inverse_bull": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004"
+     ]
+    },
+    {
+     "sector": "物流",
+     "stocks": [
+      "600180"
+     ]
+    }
+   ],
    "inverse_bear": [],
    "hedge": [],
    "flow_evidence": {
