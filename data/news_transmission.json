@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-04T02:39:03+08:00",
+ "ts": "2026-12-04T09:56:25+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 2,
+ "n_input": 368,
+ "n_transmissions": 3,
  "n_rules": 16,
  "rules": [
   {
@@ -79,36 +79,46 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "复职利益冲突问题引关注，黄仁勋称不知特朗普和其他高官曾投资英伟达",
-   "source": "华尔街见闻",
-   "time": "2026-12-04T02:32:46+08:00",
-   "url": "https://wallstreetcn.com/livenews/3210224",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "中国疾控中心：流感病毒检测阳性率继续上升",
+   "source": "澎湃新闻",
+   "time": "2026-12-04T09:56:19+08:00",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34619261",
+   "transmission_id": "epidemic",
+   "label": "疫情",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "军工",
+     "sector": "医药",
      "stocks": [
-      "002383",
-      "301311",
-      "688171"
+      "603716"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "300753"
      ]
     }
    ],
    "inverse_bull": [],
    "inverse_bear": [
     {
-     "sector": "航空",
+     "sector": "旅游",
      "stocks": [
-      "688122",
-      "600221"
+      "002627"
      ]
     },
     {
-     "sector": "旅游",
+     "sector": "航空",
      "stocks": [
-      "600706"
+      "688122",
+      "002928"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "600754"
      ]
     }
    ],
@@ -122,37 +132,52 @@
    }
   },
   {
-   "title": "阿森纳1:1布伦特福德",
-   "source": "抖音热点",
-   "time": "2026-12-04T02:12:35+08:00",
-   "url": "https://www.douyin.com/hot/2777491",
-   "transmission_id": "oil_up",
-   "label": "油价上涨",
+   "title": "俄版“星链”宣布第三批卫星入轨，该企业前一天刚被英国制裁",
+   "source": "凤凰网",
+   "time": "2026-12-04T09:43:45+08:00",
+   "url": "https://news.ifeng.com/c/8yZadd3JMt3",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "半导体设备",
+     "stocks": [
+      "688709",
+      "000066"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": null,
+    "trade_date": null,
+    "event_date": "2026-12-04",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+  },
+  {
+   "title": "特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑”",
+   "source": "财联社热门",
+   "time": "2026-12-04T09:42:15+08:00",
+   "url": "https://www.cls.cn/detail/2552595",
+   "transmission_id": "rate_cut",
+   "label": "降息/宽松",
    "direct_bear": [],
    "direct_bull": [
     {
-     "sector": "油服工程",
+     "sector": "科技",
      "stocks": [
-      "002629"
+      "688435"
      ]
     }
    ],
    "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空机场",
-     "stocks": [
-      "600221"
-     ]
-    },
-    {
-     "sector": "化工",
-     "stocks": [
-      "688146",
-      "600378"
-     ]
-    }
-   ],
+   "inverse_bear": [],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
