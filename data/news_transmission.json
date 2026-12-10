@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-10T11:36:11+08:00",
+ "ts": "2026-12-10T14:34:38+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 364,
- "n_transmissions": 4,
+ "n_input": 362,
+ "n_transmissions": 6,
  "n_rules": 16,
  "rules": [
   {
@@ -79,28 +79,20 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "高校教师课堂与学生冲突后被辞退",
-   "source": "微博热搜",
-   "time": "2026-12-10T11:24:52+08:00",
-   "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E6%A0%A1%E6%95%99%E5%B8%88%E8%AF%BE%E5%A0%82%E4%B8%8E%E5%AD%A6%E7%94%9F%E5%86%B2%E7%AA%81%E5%90%8E%E8%A2%AB%E8%BE%9E%E9%80%80%23&t=31&band_rank=30&Refer=top",
+   "title": "巴基斯坦空袭阿富汗后，阿方发动报复性空袭，两国矛盾为何持续难以化解？阿巴冲突将如何发展？",
+   "source": "知乎热榜",
+   "time": "2026-12-10T14:34:27+08:00",
+   "url": "https://www.zhihu.com/question/2113908398181966361",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688629"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
      "sector": "航空",
      "stocks": [
-      "002928",
-      "688297"
+      "002928"
      ]
     },
     {
@@ -123,26 +115,18 @@
   {
    "title": "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”",
    "source": "凤凰网",
-   "time": "2026-12-10T11:13:57+08:00",
+   "time": "2026-12-10T14:23:41+08:00",
    "url": "https://news.ifeng.com/c/8yjUtBf2JQv",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688629"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
      "sector": "航空",
      "stocks": [
-      "002928",
-      "688297"
+      "002928"
      ]
     },
     {
@@ -163,19 +147,19 @@
    }
   },
   {
-   "title": "失业断供 房子一定会被拍卖吗",
-   "source": "百度热搜",
-   "time": "2026-12-10T11:12:36+08:00",
-   "url": "https://www.baidu.com/s?wd=%E5%A4%B1%E4%B8%9A%E6%96%AD%E4%BE%9B+%E6%88%BF%E5%AD%90%E4%B8%80%E5%AE%9A%E4%BC%9A%E8%A2%AB%E6%8B%8D%E5%8D%96%E5%90%97",
-   "transmission_id": "export_control",
-   "label": "出口管制/制裁",
+   "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+   "source": "财联社热门",
+   "time": "2026-12-10T14:23:41+08:00",
+   "url": "https://www.cls.cn/detail/2558013",
+   "transmission_id": "rate_hike",
+   "label": "加息/紧缩",
    "direct_bear": [],
    "direct_bull": [],
    "inverse_bull": [
     {
-     "sector": "半导体设备",
+     "sector": "银行",
      "stocks": [
-      "301583"
+      "601398"
      ]
     }
    ],
@@ -187,14 +171,67 @@
     "trade_date": null,
     "event_date": "2026-12-10",
     "matched_codes": []
-   },
-   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
+   }
   },
   {
-   "title": "美财长现场回怼记者：为什么要制裁中国？中国是很好的合作伙伴",
-   "source": "澎湃新闻",
-   "time": "2026-12-10T11:36:05+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34659154",
+   "title": "特朗普炮轰美联储加息：正竭尽所能扼杀美国经济！",
+   "source": "财联社热门",
+   "time": "2026-12-10T14:23:41+08:00",
+   "url": "https://www.cls.cn/detail/2558031",
+   "transmission_id": "rate_hike",
+   "label": "加息/紧缩",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "银行",
+     "stocks": [
+      "601398"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": null,
+    "trade_date": null,
+    "event_date": "2026-12-10",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "专家称美联储加息对A股影响不大",
+   "source": "抖音热点",
+   "time": "2026-12-10T14:23:42+08:00",
+   "url": "https://www.douyin.com/hot/2793664",
+   "transmission_id": "rate_hike",
+   "label": "加息/紧缩",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "银行",
+     "stocks": [
+      "601398"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": null,
+    "trade_date": null,
+    "event_date": "2026-12-10",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "普京年度记者会将举行，美国记者不出席，担心俄采取对等制裁",
+   "source": "凤凰网",
+   "time": "2026-12-10T14:23:41+08:00",
+   "url": "https://original.ifeng.com/c/8yjr0MWoBRf",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
    "direct_bear": [],
@@ -203,7 +240,8 @@
     {
      "sector": "半导体设备",
      "stocks": [
-      "301583"
+      "688797",
+      "688785"
      ]
     }
    ],
