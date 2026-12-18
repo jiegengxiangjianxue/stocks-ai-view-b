@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-18T14:26:35+08:00",
+ "ts": "2026-12-18T21:11:21+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 359,
- "n_transmissions": 0,
+ "n_input": 357,
+ "n_transmissions": 1,
  "n_rules": 16,
  "rules": [
   {
@@ -77,5 +77,61 @@
   "n_dated_rows": 0
  },
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
- "transmissions": []
+ "transmissions": [
+  {
+   "title": "成大生物：抗狂犬病病毒全人源组合抗体注射液获临床试验批准",
+   "source": "财联社电报",
+   "time": "2026-12-18T20:42:05+08:00",
+   "url": "https://www.cls.cn/detail/2566438",
+   "transmission_id": "epidemic",
+   "label": "疫情",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "医药",
+     "stocks": [
+      "600829",
+      "300086"
+     ]
+    },
+    {
+     "sector": "医疗器械",
+     "stocks": [
+      "688253"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    },
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "603261",
+      "600515"
+     ]
+    },
+    {
+     "sector": "餐饮",
+     "stocks": [
+      "000721"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": null,
+    "trade_date": null,
+    "event_date": "2026-12-18",
+    "matched_codes": []
+   }
+  }
+ ]
 }
