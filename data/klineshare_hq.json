@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T15:28:54+08:00",
+ "ts": "2026-12-22T23:15:41+08:00",
  "engine": "collect_klineshare v1 (hq.klineshare.cn 免 key 看板接口)",
  "source": "hq.klineshare.cn",
  "n_symbols": 8,
@@ -16,7 +16,7 @@
    "pre_close": 11.81,
    "price": 11.75,
    "symbol": "601098.SS",
-   "timestamp": 1797924619727,
+   "timestamp": 1797952625983,
    "turnover": 90650000.0,
    "volume": 7718500.0
   },
@@ -32,7 +32,7 @@
    "pre_close": 35.42,
    "price": 33.66,
    "symbol": "002242.SZ",
-   "timestamp": 1797924621324,
+   "timestamp": 1797952627575,
    "turnover": 3617070000.0,
    "volume": 109125500.0
   },
@@ -48,7 +48,7 @@
    "pre_close": 24.6,
    "price": 24.55,
    "symbol": "600085.SS",
-   "timestamp": 1797924622859,
+   "timestamp": 1797952629143,
    "turnover": 217870000.0,
    "volume": 8908500.0
   },
@@ -64,7 +64,7 @@
    "pre_close": 12.88,
    "price": 12.85,
    "symbol": "002675.SZ",
-   "timestamp": 1797924624399,
+   "timestamp": 1797952630731,
    "turnover": 57950000.0,
    "volume": 4487500.0
   },
@@ -80,7 +80,7 @@
    "pre_close": 25.98,
    "price": 24.9,
    "symbol": "301190.SZ",
-   "timestamp": 1797924625955,
+   "timestamp": 1797952632307,
    "turnover": 203540000.0,
    "volume": 8073500.0
   },
@@ -96,7 +96,7 @@
    "pre_close": 8.23,
    "price": 7.41,
    "symbol": "002467.SZ",
-   "timestamp": 1797924627511,
+   "timestamp": 1797952634084,
    "turnover": 1074280000.0,
    "volume": 142358700.0
   },
@@ -112,7 +112,7 @@
    "pre_close": 33.74,
    "price": 34.3,
    "symbol": "600323.SS",
-   "timestamp": 1797924629272,
+   "timestamp": 1797952635651,
    "turnover": 142000000.0,
    "volume": 4167700.0
   },
@@ -128,7 +128,7 @@
    "pre_close": 8.62,
    "price": 8.73,
    "symbol": "601398.SS",
-   "timestamp": 1797924630817,
+   "timestamp": 1797952637226,
    "turnover": 2923920000.0,
    "volume": 337785900.0
   }
